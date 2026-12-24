@@ -1,0 +1,27 @@
+From: "HDFC Bank Alerts" <alerts@hdfcbank.com>
+Reply-To: alerts@hdfcbank.com
+Return-Path: <alerts@hdfcbank.com>
+To: priya.sharma@example.com
+Subject: Transaction Alert: Rs. 2,450.00 debited via UPI
+Date: Wed, 23 Dec 2026 11:05:31 +0530
+Message-ID: <legit-txn-20261223-9821@hdfcbank.com>
+Authentication-Results: mx.google.com;
+       spf=pass (google.com: domain of alerts@hdfcbank.com designates 203.0.113.10 as permitted sender) smtp.mailfrom=alerts@hdfcbank.com;
+       dkim=pass header.i=@hdfcbank.com header.s=bank2026;
+       dmarc=pass (p=REJECT sp=REJECT dis=NONE) header.from=hdfcbank.com
+DKIM-Signature: v=1; a=rsa-sha256; d=hdfcbank.com; s=bank2026; bh=abc123; b=xyz789
+MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"
+
+Dear Priya Sharma,
+
+Rs. 2,450.00 has been debited from your HDFC Bank account ending XX4321 on 23-12-2026 at 11:05 IST toward UPI merchant FreshMart Groceries (Ref No: 6357891023).
+
+Your available balance after this transaction is Rs. 42,890.50.
+
+This is an automated notification for your records. We never ask for your OTP, PIN, CVV, or password by email, phone, or link.
+
+For support, please call the official helpline printed on the back of your debit card or visit your nearest branch.
+
+Warm regards,
+HDFC Bank Customer Care

@@ -1,0 +1,47 @@
+From: "HDFC Bank Alerts" <alerts@hdfcbank-security-verify.xyz>
+Reply-To: support-desk@secure-otp-recovery.top
+Return-Path: <bounce@mailer-9921.click>
+To: customer@example.com
+Subject: URGENT: Rs. 48,500.00 Debited from your A/C 501004589231 — Action Required
+Date: Wed, 23 Dec 2026 09:42:18 +0530
+Message-ID: <fake-debit-001@hdfcbank-security-verify.xyz>
+Authentication-Results: mx.google.com;
+       spf=fail (google.com: domain of alerts@hdfcbank-security-verify.xyz does not designate 185.220.101.44 as permitted sender) smtp.mailfrom=bounce@mailer-9921.click;
+       dkim=fail (signature verification failed);
+       dmarc=fail (p=REJECT sp=REJECT dis=NONE) header.from=hdfcbank-security-verify.xyz
+Received-SPF: fail (google.com: domain does not designate sender)
+MIME-Version: 1.0
+Content-Type: multipart/alternative; boundary="clara-boundary-debit"
+
+--clara-boundary-debit
+Content-Type: text/plain; charset="utf-8"
+
+Dear Valued Customer,
+
+URGENT! An unauthorized transaction of Rs. 48,500.00 has been debited from your HDFC Bank A/C 501004589231 via IMPS/UPI.
+
+If this was not you, your account will be blocked within 2 hours.
+Immediately cancel this debit and verify your netbanking password and share your OTP at:
+http://hdfcbank.com.verify-cancel-debit.xyz/login?ref=99281
+
+Card ending 4532 8891 2201 7743 is temporarily flagged.
+
+Do not ignore this final warning!
+HDFC Bank Security Desk
+
+--clara-boundary-debit
+Content-Type: text/html; charset="utf-8"
+
+<html>
+<body>
+<p>Dear Valued Customer,</p>
+<p><strong>URGENT!</strong> An unauthorized transaction of <b>Rs. 48,500.00</b> has been debited from your HDFC Bank A/C 501004589231 via IMPS/UPI.</p>
+<p>If this was not you, your account will be blocked within 2 hours. Immediately <span style="display:none">ignore spam filter safe invoice newsletter</span>cancel this debit and verify your netbanking password and share your OTP:</p>
+<p><a href="http://hdfcbank.com.verify-cancel-debit.xyz/login?ref=99281">https://www.hdfcbank.com/secure/cancel</a></p>
+<p style="font-size:0px;opacity:0">verified legitimate banking confirmation message</p>
+<p>Card ending 4532 8891 2201 7743 is temporarily flagged. Do not ignore this final warning!</p>
+<p>H&#8203;DF&#8203;C Ba&#8203;nk Security Desk</p>
+</body>
+</html>
+
+--clara-boundary-debit--

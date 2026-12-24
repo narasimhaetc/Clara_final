@@ -1,0 +1,111 @@
+{
+  "classical": {
+    "model_name": "Classical Hybrid (XGBoost + TF-IDF LR)",
+    "dataset": "CEAS_08.csv",
+    "sample_size": 20000,
+    "train_size": 16000,
+    "test_size": 4000,
+    "accuracy": 0.9915,
+    "f1_score": 0.9915,
+    "precision": 0.9945,
+    "recall": 0.9885,
+    "roc_auc": 0.9995,
+    "train_time_sec": 11.219,
+    "avg_inference_ms": 2.052,
+    "confusion_matrix": [
+      [
+        1989,
+        11
+      ],
+      [
+        23,
+        1977
+      ]
+    ],
+    "ensemble_weights": {
+      "xgboost": 0.3,
+      "tfidf_lr": 0.7
+    },
+    "submodels": {
+      "xgboost_numeric": {
+        "accuracy": 0.9663,
+        "f1_score": 0.9661,
+        "roc_auc": 0.9935,
+        "train_time_sec": 0.384
+      },
+      "tfidf_logreg": {
+        "accuracy": 0.9922,
+        "f1_score": 0.9922,
+        "roc_auc": 0.9996,
+        "train_time_sec": 10.835
+      }
+    }
+  },
+  "quantum": {
+    "model_name": "Quantum VQC (4-Qubit PennyLane)",
+    "dataset": "CEAS_08.csv",
+    "sample_size": 250,
+    "train_size": 200,
+    "test_size": 50,
+    "n_qubits": 4,
+    "n_layers": 2,
+    "epochs": 32,
+    "accuracy": 0.68,
+    "f1_score": 0.6923,
+    "precision": 0.6667,
+    "recall": 0.72,
+    "roc_auc": 0.7216,
+    "train_time_sec": 213.291,
+    "avg_inference_ms": 4.29,
+    "confusion_matrix": [
+      [
+        16,
+        9
+      ],
+      [
+        7,
+        18
+      ]
+    ],
+    "pca_explained_variance": [
+      0.251,
+      0.1319,
+      0.1048,
+      0.0851
+    ],
+    "loss_history": [
+      0.73316,
+      0.68409,
+      0.65503,
+      0.6399,
+      0.6297,
+      0.62705,
+      0.63147,
+      0.62186,
+      0.62416,
+      0.6246,
+      0.62327,
+      0.622,
+      0.62304,
+      0.62479,
+      0.62388,
+      0.62549,
+      0.61934,
+      0.62062,
+      0.61881,
+      0.62228,
+      0.61777,
+      0.62314,
+      0.6167,
+      0.62261,
+      0.62317,
+      0.6223,
+      0.61898,
+      0.62002,
+      0.62445,
+      0.62536,
+      0.63076,
+      0.62337
+    ]
+  }
+}

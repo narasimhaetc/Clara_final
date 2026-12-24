@@ -1,0 +1,40 @@
+From: "SBI KYC Verification" <notice@sb1-kyc-update.top>
+Reply-To: kyc-help@bit-alerts.xyz
+Return-Path: <bounce@untrusted-relay.info>
+To: customer@example.com
+Subject: Final Notice: Your SBI Account Will Be Suspended Today — Update KYC Immediately
+Date: Wed, 23 Dec 2026 10:15:04 +0530
+Message-ID: <fake-kyc-002@sb1-kyc-update.top>
+Authentication-Results: mx.google.com;
+       spf=softfail (google.com: domain of notice@sb1-kyc-update.top does not designate sender) smtp.mailfrom=bounce@untrusted-relay.info;
+       dkim=none (message not signed);
+       dmarc=fail (p=NONE) header.from=sb1-kyc-update.top
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="clara-boundary-kyc"
+
+--clara-boundary-kyc
+Content-Type: text/plain; charset="utf-8"
+
+Dear Customer,
+
+Your SBI Bank account 309812345678 has been placed on hold due to KYC expired status.
+Your account will be frozen within 24 hours unless you complete your KYC verification immediately!
+
+Please login now and enter your ATM PIN, CVV, and PAN details using one of the links below:
+- http://192.168.45.21/sbi-kyc/verify
+- https://bit.ly/3xFakeKyc
+- https://xn--sb-7ja.com/rekyc
+
+Alternatively, open the attached KYC_Update_Form.pdf.exe to submit offline.
+
+Immediate action required!
+State Bank of India Support Team
+
+--clara-boundary-kyc
+Content-Type: application/octet-stream; name="KYC_Update_Form.pdf.exe"
+Content-Disposition: attachment; filename="KYC_Update_Form.pdf.exe"
+Content-Transfer-Encoding: base64
+
+Q2xhcmEgYmVuaWduIHRlc3QgYXR0YWNobWVudCBzdHViIChub3QgYW4gZXhlY3V0YWJsZSku
+
+--clara-boundary-kyc--
